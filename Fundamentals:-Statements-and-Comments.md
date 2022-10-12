@@ -19,7 +19,7 @@ var .y: .Int := {
 result has access to the statement scope
 
 # Comments
-same as in C language, but **backslash** (\) is used instead of slash (/)
+same as in C language, but **backslash** (\\) is used instead of slash (/)
 ## Single-Line Comments
 ```
 \\ comment
