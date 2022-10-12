@@ -52,7 +52,7 @@ var .a, .b, .c: .Int := 1, 2, 3;
 
 You can desctructure an object 
 ```
-var (.a, .b, .c): .Tuple<.Int, .Int, .String> := (1, 2, "c");
+var (.a, .b, .c): (.Int, .Int, .String) := (1, 2, "c");
 (.a, .b, .c) := (4, 5, "d");
 { .a, .b, .c:=.str } := { .a:=7, .b:=8, .str:="abc" };
 ```
