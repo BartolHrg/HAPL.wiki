@@ -45,6 +45,14 @@ Can be created on stack
 
 `{ .a:=.A, .b:=.B }`
 
+# Constants
+
+`.T const`
+
+# Nullable
+
+`.T?`
+
 # Generics
 
 `.A<.T>`
