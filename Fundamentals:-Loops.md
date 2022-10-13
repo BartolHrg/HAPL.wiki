@@ -17,7 +17,7 @@ loop .name {
 
 Iterates over iterable
 ```
-for .el in .list {
+for .el: .Type in .list {
     ...
 }
 ```
@@ -26,7 +26,7 @@ the name is derived from variable
 ## ranges
 `start -> stop by step`  
 `->`  for exclusive upper bound  
-`->>` for inclusive upper bound  
+`->>` for inclusive upper bound (I remember it like this: this one has one more ">" and iterates one more number)  
 optional `by` for increment (or decrement)  
 ```
 for .i in 0 -> .n {
