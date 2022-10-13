@@ -54,7 +54,7 @@ before {
 you can control flow with these keywords  
 * `skip;` to go to the next iteration (like `continue` in other languages)  
 * `break;` to irregularly exit the loop  
-* `exit;` to regularly exit the loop  
+* `stop;` to regularly exit the loop  
 
 To use them on some named loop: `skip .name;`  
 If you have multiple variables in `for` like `for (.x, .y) in .points` use `skip (.x, .y);`  
@@ -63,7 +63,7 @@ If you have multiple variables in `for` like `for (.x, .y) in .points` use `skip
 
 0 or more checkpoints  
 * `while` regularly exit the loop  
-* `exit if` same as `while`  
+* `stop if` same as `while`  
 * `break if` irregularly exit the loop  
 * `skip if` to go to the next iteration
 
