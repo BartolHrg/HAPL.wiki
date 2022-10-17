@@ -62,26 +62,26 @@ If you have multiple variables in `for` like `for (.x, .y) in .points` use `skip
 ***
 
 0 or more checkpoints  
-* `while` regularly exit the loop  
-* `stop if` same as `while`  
-* `break if` irregularly exit the loop  
-* `skip if` to go to the next iteration
+* `while cond do` regularly exit the loop  
+* `stop if cond else` same as `while`  
+* `break if cond else` irregularly exit the loop  
+* `skip if cond else` to go to the next iteration
 
 used like  
 ```
 loop {
     ...
-} while cond {
+} while cond do {
     ...
 }
 ```
 the block is optional if empty
 ```
-loop while cond {
+loop while cond do {
     ...
 }
 ```
-put `;` if the last block is not present
+put `;` and don't use `do` or `else` if the last block is not present
 ```
 loop {
     ...
@@ -122,7 +122,7 @@ the exception is the `didn't break` block since variables declared in it may or 
 # Expression
 if some block is a "statement with value", the loop becomes a generator expression and is not looped immediately  
 ```
-.inverses := [for .i in .numbres skip if .i == 0 => 1/.i];
+.inverses := [for .i in .numbres skip if .i == 0 else => 1/.i];
 .inverses := [for .i in .numbres { if i == 0 { skip; } } => 1/.i];
 ```
 though here it is executed immediately because it is used for creating the list
