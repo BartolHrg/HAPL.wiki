@@ -73,5 +73,16 @@ If `default` is not present, do nothing.
 you can use `case .a => expression` or "statement with value" `case .a { ... } => value`  
 If `default` is not present, throws an exception.  
 
+# Goto
+Use with caution  
+especially be careful about (un)initialized variables  
+```
+label .lab1;
+goto .lab1;
+```
+
+
+***
+
 
 Additional functionality (like pattern matching) could be added later
