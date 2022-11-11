@@ -15,6 +15,6 @@ It has
 * variables start with a dot,
 * **MACROS** that can change the syntax and semantics of your code
 
-And if you are scared by confusing C/C++ macros, don't worry
-These are not like those that barely even do test replacement.
+And if you are scared by confusing C/C++ macros, don't worry  
+These are not like those that barely even do text replacement.  
 These macros are complete functions and code
