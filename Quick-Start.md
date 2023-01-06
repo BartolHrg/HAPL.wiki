@@ -115,7 +115,7 @@ similar to comments ([NmTx](https://github.com/BartolHrg/XNmTx/wiki/NmTx))
 *;`1st and only line
 (*);`1st and only line
 
-var .l = "line";
+def .l = "line";
 "
  1st $.l
  2nd ${.l}
@@ -169,7 +169,7 @@ loop { \\ A, check cond, B, A, check cond, B, ...
 }
 \\ break, exit, next, skip
 \\ use `break;` or `break .name;` or `break (.x, .y);`
-var .even := [from .numbers get .n skip if .n % 2 = 1 => .n];
+def .even := [from .numbers get .n skip if .n % 2 = 1 => .n];
 ```
 # Exceptions
 ```
@@ -193,9 +193,9 @@ fun .name(.arg1: .T1, .arg2: .T2) -> .ReturnType => value
 # Classes
 ```
 class .Name : .Base {
-  var .member: .Type := initial;
+  def .member: .Type := initial;
   constructor(.member+) {} \\ `member` will be auto-assigned because of `+`
-  var .property {
+  def .property {
     get() => .super.property;
   }
   fun .method() {
